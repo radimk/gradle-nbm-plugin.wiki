@@ -7,3 +7,5 @@
     compileJava {
       options.compilerArgs = ['-sourcepath', "$project.projectDir/src/main/resources"]
     }
+
+**Multi-module setup and auto-update-center?** Take a look at [guai's example](https://github.com/guai/gradle-nbm-plugin/commit/bd4d960e7a7d007869740fb24bc550506fd230fb) or possibly in the future [netbeans-gradle-project](https://github.com/kelemen/netbeans-gradle-project) can have more complete example.
