@@ -1,3 +1,6 @@
+# 1.15.0
+Improvements when specifying friend packages - patch by Atila Kelemen
+
 # 1.14.0
 Ability to specify target cluster for created module - patch by Richard-Cranium
 
