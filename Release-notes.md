@@ -1,3 +1,6 @@
+# 1.16.0
+Compatibility with Gradle 3.4 fixed (issue #22)
+
 # 1.15.0
 Improvements when specifying friend packages - patch by Atila Kelemen
 
